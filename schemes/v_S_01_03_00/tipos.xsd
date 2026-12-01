@@ -794,6 +794,41 @@
                                 <xs:documentation>Demais tipos de jornada</xs:documentation>
                             </xs:annotation>
                         </xs:enumeration>
+                        <xs:enumeration value="13">
+                            <xs:annotation>
+                                <xs:documentation>Jornada com um DSR sempre no domingo e o outro em dia fixo da semana</xs:documentation>
+                            </xs:annotation>
+                        </xs:enumeration>
+                        <xs:enumeration value="14">
+                            <xs:annotation>
+                                <xs:documentation>Jornada com um DSR sempre no domingo e o outro em dia variável</xs:documentation>
+                            </xs:annotation>
+                        </xs:enumeration>
+                        <xs:enumeration value="15">
+                            <xs:annotation>
+                                <xs:documentation>Jornada com dois DSR em dias variáveis, com coincidência periódica com o domingo</xs:documentation>
+                            </xs:annotation>
+                        </xs:enumeration>
+                        <xs:enumeration value="16">
+                            <xs:annotation>
+                                <xs:documentation>Jornada com dois DSR em dias fixos da semana, distintos do domingo, acrescidos de folga extra periódica no domingo</xs:documentation>
+                            </xs:annotation>
+                        </xs:enumeration>
+                        <xs:enumeration value="17">
+                            <xs:annotation>
+                                <xs:documentation>Jornada com dois DSR em dias variáveis, nunca coincidentes com o domingo</xs:documentation>
+                            </xs:annotation>
+                        </xs:enumeration>
+                        <xs:enumeration value="18">
+                            <xs:annotation>
+                                <xs:documentation>Jornada com dois DSR em dias fixos da semana, nunca coincidentes com o domingo</xs:documentation>
+                            </xs:annotation>
+                        </xs:enumeration>
+                        <xs:enumeration value="19">
+                            <xs:annotation>
+                                <xs:documentation>Regime compensatório diferente do 5x2, previsto em convenção coletiva, acordo coletivo ou portaria, com média mínima de duas folgas semanais</xs:documentation>
+                            </xs:annotation>
+                        </xs:enumeration>
                     </xs:restriction>
                 </xs:simpleType>
             </xs:element>
