@@ -416,7 +416,7 @@
                                         "tpacconv": {
                                             "required": true,
                                             "type": "string",
-                                            "pattern": "^[A-I]{1}$"
+                                            "pattern": "^[A-J]{1}$"
                                         },
                                         "dsc": {
                                             "required": true,
@@ -702,7 +702,7 @@
                                 "tpacconv": {
                                     "required": true,
                                     "type": "string",
-                                    "pattern": "^(A|B|C|D|E|F|G|H)$"
+                                    "pattern": "^(A|B|C|D|E|F|G|H|I|J)$"
                                 },
                                 "compacconv": {
                                     "required": false,
